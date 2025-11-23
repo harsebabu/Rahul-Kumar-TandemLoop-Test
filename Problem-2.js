@@ -1,0 +1,12 @@
+
+function generateSeries(a) {
+    let result = [];
+    for (let i = 1; i <= a * 2; i += 2) {
+        result.push(i);
+    }
+    return result;
+}
+
+
+console.log(generateSeries(5)); 
+
